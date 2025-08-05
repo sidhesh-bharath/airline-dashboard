@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+body {
+    margin: 0;
+    font-family: "Inter";
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {
+    text-align: center;
+    margin: 8vh 0;
+}
+
+.expenses {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2vh;
+}
+
+.expense {
+    display: flex;
+    align-items: center;
+    width: 20vw;
+    height: 12vh;
+    gap: 1vh;
+    border: solid 0.4vh black;
+    border-radius: 1vh;
+}
+
+.expense-left {
+    padding: 3vh 3vh;
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+}
+
+.expense-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25%;
+    padding: 3vh 4.3vh;
+    border-left: 0.4vh solid black;
+}
+
+.edit {
+    outline: none;
+    border: none;
+    background-color: rgb(235, 235, 235);
+    border-radius: 1vh;
+    padding: 1vh 1.5vh;
+    font-size: 3vh;
+    transition: ease-in-out 0.2s background-color;
+    cursor: pointer;
+}
+
+.edit:hover {
+    background-color: rgb(255, 113, 113);
+}
+
+.expense-name, .expense-amount {
+    margin: 0;
+}
+
+.link {
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    font-size: 1.25em;
+    text-decoration: none;
+    transition: ease-in-out 0.2s color;
+}
+
+.link:hover {
+    color: rgb(255, 113, 113);
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15vh;
+    margin-top: 17.5vh;
+}
